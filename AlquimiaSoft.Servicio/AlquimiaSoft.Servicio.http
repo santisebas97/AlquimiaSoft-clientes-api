@@ -1,0 +1,6 @@
+@AlquimiaSoft.Servicio_HostAddress = http://localhost:5094
+
+GET {{AlquimiaSoft.Servicio_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
