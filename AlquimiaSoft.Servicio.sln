@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37314.3 d17.14
+VisualStudioVersion = 17.14.37314.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlquimiaSoft.Servicio", "AlquimiaSoft.Servicio\AlquimiaSoft.Servicio.csproj", "{8A9605AD-F412-471D-B5E9-29E8441C5181}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlquimiaSoft.Datos", "AlquimiaSoft.Datos\AlquimiaSoft.Datos.csproj", "{C11BB74F-8E2B-427A-9F83-A22B570B9AF0}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlquimiaSoft.Modelo", "AlquimiaSoft.Modelo\AlquimiaSoft.Modelo.csproj", "{CA93A903-149C-493C-8819-85F71351C1BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlquimiaSoft.Tests", "AlquimiaSoft.Tests\AlquimiaSoft.Tests.csproj", "{C6244D8D-25E7-4773-A75C-B2739CEA4B81}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{CA93A903-149C-493C-8819-85F71351C1BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CA93A903-149C-493C-8819-85F71351C1BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CA93A903-149C-493C-8819-85F71351C1BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6244D8D-25E7-4773-A75C-B2739CEA4B81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6244D8D-25E7-4773-A75C-B2739CEA4B81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6244D8D-25E7-4773-A75C-B2739CEA4B81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6244D8D-25E7-4773-A75C-B2739CEA4B81}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
